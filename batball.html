@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bat Ball Stump Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game">
+    <h1>Bat Ball Stump Game</h1>
+
+    <div class="choices">
+      <img src="images/bat.png" alt="Bat" onclick="playGame('Bat')">
+      <img src="images/ball.png" alt="Ball" onclick="playGame('Ball')">
+      <img src="images/stump.png" alt="Stump" onclick="playGame('Stump')">
+    </div>
+
+    <div class="result">
+      <p id="moves"></p>
+      <p id="outcome"></p>
+      <p id="score"></p>
+    </div>
+
+    <div id="history">
+      <h3>Game History</h3>
+      <ul id="history-list"></ul>
+    </div>
+
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+
+    <button onclick="resetGame()">Reset Game</button>
+  </div>
+
+  <!-- Sounds -->
+  <audio id="click-sound" src="sounds/click.mp3"></audio>
+  <audio id="win-sound" src="sounds/win.mp3"></audio>
+  <audio id="lose-sound" src="sounds/lose.mp3"></audio>
+
+  <script src="bstball.js"></script>
+</body>
+</html>

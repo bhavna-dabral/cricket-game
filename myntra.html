@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class ="button-1" onclick="
+     count+=1;
+     document.querySelector('#count-value').innerText=`Your Bag has ${count} Items`;"
+ >Add to Bag</button>
+      
+
+    <button class="button-2" onclick="count--;
+    document.querySelector('#count-value').innerText=`Your Bag has ${count} Items`;"> Move to WishList</button>
+    <button class="button-3" onclick="count+=2;
+    document.querySelector('#count-value').innerText=` Your Bag has ${count} Items`;"> Add 1+1 set Items</button>
+
+    <h1 id="count-value"></h1>
+    <script>
+        let count=0;
+        document.querySelector('#count-value').innerText=`Your Bag has ${count} Items`;
+
+    </script>
+    
+</body>
+</html>
